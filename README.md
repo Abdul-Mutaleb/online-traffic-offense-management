@@ -36,6 +36,9 @@
 ```bash
     composer require karim007/laravel-bkash-tokenize
 ```
+```bash
+    composer require barryvdh/laravel-dompdf
+```
 
 ```bash
     php artisan vendor:publish --provider="Karim007\LaravelBkashTokenize\BkashTokenizeServiceProvider" --tag="config"
@@ -76,6 +79,24 @@
     ```bash
      php artisan serve
     ```
+####################################
+
+**bKash sandbox**
+
+1. 📱 Demo Wallet Number
+```bash
+    01770618575
+```
+2. 🔐 PIN
+```
+    123456
+```
+3. 📩 OTP
+```
+    12121
+```
+
+####################################
 
 &nbsp;
 
@@ -135,4 +156,3 @@ To ensure code consistency, readability, and maintainability, all developers mus
 -   Table names must be plural (`users`, `funds`, `transactions`).
 -   Columns must use `snake_case` (e.g., `user_id`, `total_amount`).
 
-# online-traffic-offense-management
